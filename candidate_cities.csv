@@ -1,0 +1,13 @@
+city,region,lat,lon,pop_15min_radius,demand_potential,tech_income_readiness,operational_feasibility,weekly_adoption_pct
+Cambridge,East,42.3736,-71.1097,210000,9,10,8,2.833
+Quincy,East,42.2529,-71.0023,130000,7,8,6,2.40
+Framingham,East,42.2793,-71.4162,95000,6,8,7,2.30
+Lowell,East,42.6334,-71.3162,110000,6,6,6,2.00
+Brockton,East,42.0834,-71.0184,95000,6,5,6,1.80
+Lawrence,East,42.7070,-71.1631,80000,6,4,5,1.60
+New Bedford,East,41.6362,-70.9342,90000,5,4,6,1.60
+Worcester,Central,42.2626,-71.8023,185000,8,7,9,2.270
+Fitchburg,Central,42.5834,-71.8023,60000,4,5,6,1.50
+Springfield,West,42.1015,-72.5898,155000,7,6,8,2.032
+Holyoke,West,42.2043,-72.6162,70000,4,4,6,1.40
+Pittsfield,West,42.4501,-73.2454,45000,3,5,5,1.20
